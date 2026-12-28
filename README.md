@@ -73,7 +73,7 @@ A trusted label must originate from a code path the labeled data can never reach
 
 ## Disclosure
 
-Reported to Microsoft MSRC, case 126767. Assessed as Defense-in-Depth, closed, no CVE issued. The reachability limit in BEAT C is acknowledged; the parser defect is documented as the point. A related third finding (compaction-strategy laundering) has no PoC yet.
+Reported to Microsoft MSRC, case 126767. Assessed as Defense-in-Depth, closed, no CVE issued. The reachability limit in BEAT C is acknowledged; the parser defect is documented as the point.
 
 ## Responsible use
 
