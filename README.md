@@ -98,4 +98,4 @@ Local FIDES instance and stub tools only. Use only against systems you own or ar
 
 ## License
 
-No license file is included yet. Add one (MIT or Apache-2.0) before publishing.
+MIT. See [LICENSE](LICENSE).
